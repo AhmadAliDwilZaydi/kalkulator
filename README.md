@@ -24,3 +24,13 @@ Kelas: 5B
 
 Pengembangan fitur dilakukan melalui branch dan digabungkan ke main.
 - Perpangkatan
+
+## Fitur
+- Penjumlahan (tambah)
+- Pengurangan (kurang)
+- Perkalian (kali)
+- Pembagian (bagi)
+- Pangkat
+- Maksimum
+- Modulus
+- Akar
